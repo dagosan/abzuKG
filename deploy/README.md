@@ -24,7 +24,7 @@ Five containers, all started by one `docker compose`:
 | `Dockerfile` (repo root) | Builds the app with Node 22, then copies it into nginx |
 | `docker-compose.yml` (repo root) | The five containers; restart with the NAS |
 | `deploy/nginx.conf` | Deep links (`/section-of-line/…`) load the app; `/era/` goes to Tiamat, `/auth/` to Keycloak; caching |
-| `deploy/bootstrap.json` | Default config: modern UI, ERA theme, ERA endpoint, map centred on Belgium at zoom 8 (where RINF data shows), register at `/era/v1/location-codes`, login at `/auth/realms/era` |
+| `deploy/bootstrap.json` | Default config: modern UI, RINF theme, ERA endpoint, map centred on Belgium at zoom 8 (where RINF data shows), register at `/era/v1/location-codes`, login at `/auth/realms/era` |
 | `deploy/keycloak/era-realm.json` | The realm Keycloak imports the first time it starts: the five workflow roles (new accounts get *requester*), the app as a client, and the `lcm_roles` claim that carries an account's roles |
 | `deploy/update.sh` | Installs or updates both repositories from GitHub and rebuilds the containers |
 | `deploy/auto-update.sh` | For the NAS's scheduler: runs `update.sh` when GitHub has a new commit (see Update automatically) |

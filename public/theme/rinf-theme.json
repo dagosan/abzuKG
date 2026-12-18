@@ -1,8 +1,8 @@
 {
-  "name": "ERA Theme",
+  "name": "RINF Theme",
   "version": "1.0.0",
-  "description": "European Union Agency for Railways theme for the Location Code Manager. Colours, radius and type follow the ERA website (era.europa.eu, OpenEuropa Bootstrap theme): primary #004494, EU yellow #FFED00 for focus, system font stack. Added 2026-10-30.",
-  "author": "ERA",
+  "description": "Theme for the Location Code Manager and RINF Viewer: primary #004494, yellow #FFED00 for focus, system font stack, 6 px radius. Added 2026-10-30; renamed 2026-12-18.",
+  "author": "",
   "environment": {
     "development": {
       "color": "#09854C",
@@ -19,15 +19,6 @@
       "showBadge": false,
       "label": "PROD"
     }
-  },
-  "assets": {
-    "logo": "/era-logo.png",
-    "logoHeight": {
-      "xs": 32,
-      "sm": 40,
-      "md": 48
-    },
-    "favicon": "/era-favicon.ico"
   },
   "palette": {
     "mode": "light",

@@ -23,7 +23,7 @@ const CHIP_FONT_SIZE = 11;
 /**
  * One look per source, so RINF's codes and the register's read apart at a
  * glance: RINF only → outlined like the OP dots (secondary); register and RINF
- * agree → filled ERA blue; register only, not (yet) in RINF → dashed blue.
+ * agree → filled primary blue; register only, not (yet) in RINF → dashed blue.
  */
 const SOURCE_STYLES: Record<CodeSource, SxProps<Theme>> = {
   rinf: {

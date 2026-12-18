@@ -46,6 +46,6 @@
     "defaultLocale": "en"
   },
   "uiMode": "modern",
-  "themeConfigs": ["theme/era-theme.json"],
+  "themeConfigs": ["theme/rinf-theme.json"],
   "rinfSparqlEndpoint": "https://graph.data.era.europa.eu/repositories/rinf-plus"
 }

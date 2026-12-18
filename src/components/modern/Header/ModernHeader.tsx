@@ -12,7 +12,8 @@ WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
 See the Licence for the specific language governing permissions and
 limitations under the Licence. */
 
-/* Modified for the ERA RINF frontend, 2026-10-29: header search can switch to RINF. */
+/* Modified for the ERA RINF frontend, 2026-10-29: header search can switch to RINF.
+   Modified 2026-12-18: no logo is shown when the theme sets none. */
 
 import { AppBar, Box, Toolbar, Typography } from "@mui/material";
 import { useTheme } from "@mui/material/styles";
@@ -109,7 +110,7 @@ export const ModernHeader: React.FC<ModernHeaderProps> = ({ config }) => {
   };
 
   const title = formatMessage({ id: "_title" });
-  const logo = themeConfig?.assets?.logo || "/logo.png";
+  const logo = themeConfig?.assets?.logo;
   const logoHeight = themeConfig?.assets?.logoHeight;
 
   return (
@@ -127,14 +128,16 @@ export const ModernHeader: React.FC<ModernHeaderProps> = ({ config }) => {
         }}
       >
         <Toolbar disableGutters sx={headerToolbar}>
-          <Box sx={headerLogoContainer}>
-            <AppLogo
-              logo={logo}
-              logoHeight={logoHeight}
-              onClick={() => confirmLeave(goToMain)}
-              isMobile={isMobile}
-            />
-          </Box>
+          {logo && (
+            <Box sx={headerLogoContainer}>
+              <AppLogo
+                logo={logo}
+                logoHeight={logoHeight}
+                onClick={() => confirmLeave(goToMain)}
+                isMobile={isMobile}
+              />
+            </Box>
+          )}
 
           <Box sx={{ ml: { xs: 1, sm: 2 } }}>
             <Typography variant="h6" component="div" sx={headerTitle}>

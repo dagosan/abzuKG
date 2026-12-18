@@ -1,6 +1,6 @@
 {
   "uiMode": "modern",
-  "themeConfigs": ["theme/era-theme.json"],
+  "themeConfigs": ["theme/rinf-theme.json"],
   "rinfSparqlEndpoint": "https://graph.data.era.europa.eu/repositories/rinf-plus",
   "locationCodesApiUrl": "/era/v1/location-codes",
   "locationCodesLoginRequired": true,

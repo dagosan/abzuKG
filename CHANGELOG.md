@@ -19,6 +19,20 @@ service: publication to the Knowledge Graph is still to come.
 
 Versions before 0.9.0 were numbered afterwards, from the history of `master`.
 
+## [Unreleased]
+
+### Changed
+
+- The theme is now `rinf-theme.json` ("RINF Theme"), with the same colours. A
+  `bootstrap.json` that still names `theme/era-theme.json` must be changed, or
+  the app falls back to MUI's default look.
+
+### Removed
+
+- The logo in the header and the tab icon from the theme: the browser tab shows
+  the app's default icon. A theme that sets no `assets.logo` now shows no logo,
+  instead of a broken image.
+
 ## [0.9.0] - 2026-11-14
 
 Goes with tiamatLCs `master` at 522bc2a (register migrations V3 and V4, which
@@ -95,7 +109,7 @@ only add tables).
   Without it they stay in the browser, under the same rules.
 - The register runs on the NAS next to the app (Tiamat and PostGIS in the
   same Docker stack); the app's port is a setting.
-- ERA theme: colours, logo and favicon.
+- Theme: colours, logo and favicon.
 
 ### Changed
 
